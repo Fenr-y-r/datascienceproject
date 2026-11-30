@@ -1,6 +1,6 @@
 from src.datascienceproject.constants import *
 from src.datascienceproject.utils.common import read_yaml, create_directories
-from src.datascienceproject.entity.config_entity import DataIngestionconfig, DataValidationConfig, DatatransformationConfig
+from src.datascienceproject.entity.config_entity import DataIngestionconfig, DataValidationConfig, DatatransformationConfig, Modeltrainerconfig
 class ConfigurationManager:
     def __init__(self,config_filepath=CONFIG_FILE_PATH,params_filepath=PARAM_FILE_PATH,schema_filepath=SCHEMA_FILE_PATH):
         self.config=read_yaml(config_filepath)
@@ -27,4 +27,19 @@ class ConfigurationManager:
         create_directories([config.root_dir])
         data_transformation_config=DatatransformationConfig(config.root_dir,data_path=config.data_path)
         return data_transformation_config
+    
+    def get_model_trainer_config(self) ->Modeltrainerconfig:
+        config=self.config.model_trainer
+        schema=self.schema.TARGET_COLUMN
+        params=self.params.ElasticNet
+        create_directories([config.root_dir])
+        model_trainer_config=Modeltrainerconfig(root_dir=config.root_dir,
+                                                train_data=config.train_data,
+                                                test_data=config.test_data,
+                                                model_name=config.model_name,
+                                                alpha=params.alpha,
+                                                l1_ratio=params.l1_ratio,
+                                                target_column=schema.name
+                                                )    
+        return model_trainer_config
         

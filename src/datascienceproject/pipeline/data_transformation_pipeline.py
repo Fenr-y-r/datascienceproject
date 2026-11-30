@@ -1,7 +1,6 @@
 from src.datascienceproject.config.configuration import ConfigurationManager
 from src.datascienceproject.components.data_transformation import DataTransformation
 from src.datascienceproject import logger
-from src.datascienceproject.utils.common import read_yaml
 from pathlib import Path
 class DataTransformationPipeline:
     def __init__(self):
