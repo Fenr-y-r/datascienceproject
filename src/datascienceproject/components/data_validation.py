@@ -1,6 +1,4 @@
 import pandas as pd
-import os 
-from dataclasses import dataclass
 from pathlib import Path
 from src.datascienceproject import logger
 from src.datascienceproject.entity.config_entity import DataValidationConfig

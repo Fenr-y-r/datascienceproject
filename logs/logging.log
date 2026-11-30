@@ -1,120 +1,26 @@
-[2026-11-29 20:03:46,935: INFO: main: Welcome to project]
-[2026-11-29 23:33:50,829: INFO: common: yaml file: config\config.yaml loaded successfully]
-[2026-11-29 23:33:50,831: INFO: common: yaml file: params.yaml loaded successfully]
-[2026-11-29 23:34:43,216: INFO: common: yaml file: config\config.yaml loaded successfully]
-[2026-11-29 23:34:43,217: INFO: common: yaml file: params.yaml loaded successfully]
-[2026-11-29 23:34:43,219: INFO: common: yaml file: schema.yaml loaded successfully]
-[2026-11-29 23:34:43,220: INFO: common: created directory at:artifacts]
-[2026-11-29 23:34:43,221: INFO: common: created directory at:artifacts/data_ingestion]
-[2026-11-29 23:42:18,150: INFO: common: yaml file: config\config.yaml loaded successfully]
-[2026-11-29 23:42:18,152: INFO: common: yaml file: params.yaml loaded successfully]
-[2026-11-29 23:42:18,153: INFO: common: yaml file: schema.yaml loaded successfully]
-[2026-11-29 23:42:18,154: INFO: common: created directory at:artifacts]
-[2026-11-29 23:42:18,155: INFO: common: created directory at:artifacts/data_ingestion]
-[2026-11-29 23:42:19,328: INFO: 276355046: artifacts/data_ingestion/data.zip downloaded successfully]
-[2026-11-30 00:15:03,973: INFO: main: >>>> stage Data Ingestion stage started <<<<<<]
-[2026-11-30 00:15:03,975: INFO: common: yaml file: config\config.yaml loaded successfully]
-[2026-11-30 00:15:03,975: INFO: common: yaml file: params.yaml loaded successfully]
-[2026-11-30 00:15:03,976: INFO: common: yaml file: schema.yaml loaded successfully]
-[2026-11-30 00:15:03,976: INFO: common: created directory at:artifacts]
-[2026-11-30 00:15:03,976: INFO: common: created directory at:artifacts/data_ingestion]
-[2026-11-30 00:15:03,976: INFO: data_ingestion: file already exists]
-[2026-11-30 00:15:03,980: INFO: main: >>>> stage Data Ingestion stage complete <<<<<<]
-[2026-11-30 07:03:53,322: INFO: main: >>>> stage Data Ingestion stage started <<<<<<]
-[2026-11-30 07:03:53,325: INFO: common: yaml file: config\config.yaml loaded successfully]
-[2026-11-30 07:03:53,325: INFO: common: yaml file: params.yaml loaded successfully]
-[2026-11-30 07:03:53,327: INFO: common: yaml file: schema.yaml loaded successfully]
-[2026-11-30 07:03:53,327: INFO: common: created directory at:artifacts]
-[2026-11-30 07:03:53,328: INFO: common: created directory at:artifacts/data_ingestion]
-[2026-11-30 07:03:53,328: INFO: data_ingestion: file already exists]
-[2026-11-30 07:03:53,332: INFO: main: >>>> stage Data Ingestion stage complete <<<<<<]
-[2026-11-30 07:05:17,098: INFO: main: >>>> stage Data Ingestion stage started <<<<<<]
-[2026-11-30 07:05:17,100: INFO: common: yaml file: config\config.yaml loaded successfully]
-[2026-11-30 07:05:17,100: INFO: common: yaml file: params.yaml loaded successfully]
-[2026-11-30 07:05:17,102: INFO: common: yaml file: schema.yaml loaded successfully]
-[2026-11-30 07:05:17,102: INFO: common: created directory at:artifacts]
-[2026-11-30 07:05:17,102: INFO: common: created directory at:artifacts/data_ingestion]
-[2026-11-30 07:05:17,104: INFO: data_ingestion: file already exists]
-[2026-11-30 07:05:17,106: INFO: main: >>>> stage Data Ingestion stage complete <<<<<<]
-[2026-11-30 07:05:17,106: INFO: main: >>>> Stage Data Validation Stage started <<<<<<<<]
-[2026-11-30 07:05:17,108: INFO: common: yaml file: config\config.yaml loaded successfully]
-[2026-11-30 07:05:17,108: INFO: common: yaml file: params.yaml loaded successfully]
-[2026-11-30 07:05:17,110: INFO: common: yaml file: schema.yaml loaded successfully]
-[2026-11-30 07:05:17,110: INFO: common: created directory at:artifacts]
-[2026-11-30 07:05:17,110: INFO: common: created directory at:artifacts/data_ingestion]
-[2026-11-30 07:05:17,124: ERROR: main: [Errno 2] No such file or directory: 'artifacts/data_validation/status.txt']
-Traceback (most recent call last):
-  File "e:\Data analyst bootcamp\Projects\datascienceproject\datascienceproject\main.py", line 21, in <module>
-    obj.initiate_data_validation()
-  File "e:\Data analyst bootcamp\Projects\datascienceproject\datascienceproject\src\datascienceproject\pipeline\data_validation_pipeline.py", line 16, in initiate_data_validation
-    data_validation.validate_all_columns()
-  File "e:\Data analyst bootcamp\Projects\datascienceproject\datascienceproject\src\datascienceproject\components\data_validation.py", line 30, in validate_all_columns
-    raise e
-  File "e:\Data analyst bootcamp\Projects\datascienceproject\datascienceproject\src\datascienceproject\components\data_validation.py", line 26, in validate_all_columns
-    with open(self.config.status_file,"w") as f:
-FileNotFoundError: [Errno 2] No such file or directory: 'artifacts/data_validation/status.txt'
-[2026-11-30 07:07:42,820: INFO: main: >>>> stage Data Ingestion stage started <<<<<<]
-[2026-11-30 07:07:42,822: INFO: common: yaml file: config\config.yaml loaded successfully]
-[2026-11-30 07:07:42,822: INFO: common: yaml file: params.yaml loaded successfully]
-[2026-11-30 07:07:42,824: INFO: common: yaml file: schema.yaml loaded successfully]
-[2026-11-30 07:07:42,825: INFO: common: created directory at:artifacts]
-[2026-11-30 07:07:42,825: INFO: common: created directory at:artifacts/data_ingestion]
-[2026-11-30 07:07:42,825: INFO: data_ingestion: file already exists]
-[2026-11-30 07:07:42,827: INFO: main: >>>> stage Data Ingestion stage complete <<<<<<]
-[2026-11-30 07:07:42,827: INFO: main: >>>> Stage Data Validation Stage started <<<<<<<<]
-[2026-11-30 07:07:42,828: INFO: common: yaml file: config\config.yaml loaded successfully]
-[2026-11-30 07:07:42,830: INFO: common: yaml file: params.yaml loaded successfully]
-[2026-11-30 07:07:42,831: INFO: common: yaml file: schema.yaml loaded successfully]
-[2026-11-30 07:07:42,832: INFO: common: created directory at:artifacts]
-[2026-11-30 07:07:42,832: INFO: common: created directory at:artifacts/data_ingestion]
-[2026-11-30 07:07:42,844: ERROR: main: [Errno 13] Permission denied: 'artifacts/data_validation/status.txt']
-Traceback (most recent call last):
-  File "e:\Data analyst bootcamp\Projects\datascienceproject\datascienceproject\main.py", line 21, in <module>
-    obj.initiate_data_validation()
-  File "e:\Data analyst bootcamp\Projects\datascienceproject\datascienceproject\src\datascienceproject\pipeline\data_validation_pipeline.py", line 16, in initiate_data_validation
-    data_validation.validate_all_columns()
-  File "e:\Data analyst bootcamp\Projects\datascienceproject\datascienceproject\src\datascienceproject\components\data_validation.py", line 30, in validate_all_columns
-    raise e
-  File "e:\Data analyst bootcamp\Projects\datascienceproject\datascienceproject\src\datascienceproject\components\data_validation.py", line 26, in validate_all_columns
-    with open(self.config.status_file,"w") as f:
-PermissionError: [Errno 13] Permission denied: 'artifacts/data_validation/status.txt'
-[2026-11-30 07:08:01,816: INFO: main: >>>> stage Data Ingestion stage started <<<<<<]
-[2026-11-30 07:08:01,817: INFO: common: yaml file: config\config.yaml loaded successfully]
-[2026-11-30 07:08:01,818: INFO: common: yaml file: params.yaml loaded successfully]
-[2026-11-30 07:08:01,819: INFO: common: yaml file: schema.yaml loaded successfully]
-[2026-11-30 07:08:01,820: INFO: common: created directory at:artifacts]
-[2026-11-30 07:08:01,820: INFO: common: created directory at:artifacts/data_ingestion]
-[2026-11-30 07:08:01,820: INFO: data_ingestion: file already exists]
-[2026-11-30 07:08:01,823: INFO: main: >>>> stage Data Ingestion stage complete <<<<<<]
-[2026-11-30 07:08:01,823: INFO: main: >>>> Stage Data Validation Stage started <<<<<<<<]
-[2026-11-30 07:08:01,824: INFO: common: yaml file: config\config.yaml loaded successfully]
-[2026-11-30 07:08:01,824: INFO: common: yaml file: params.yaml loaded successfully]
-[2026-11-30 07:08:01,827: INFO: common: yaml file: schema.yaml loaded successfully]
-[2026-11-30 07:08:01,827: INFO: common: created directory at:artifacts]
-[2026-11-30 07:08:01,827: INFO: common: created directory at:artifacts/data_ingestion]
-[2026-11-30 07:08:01,840: ERROR: main: [Errno 13] Permission denied: 'artifacts/data_validation/status.txt']
-Traceback (most recent call last):
-  File "e:\Data analyst bootcamp\Projects\datascienceproject\datascienceproject\main.py", line 21, in <module>
-    obj.initiate_data_validation()
-  File "e:\Data analyst bootcamp\Projects\datascienceproject\datascienceproject\src\datascienceproject\pipeline\data_validation_pipeline.py", line 16, in initiate_data_validation
-    data_validation.validate_all_columns()
-  File "e:\Data analyst bootcamp\Projects\datascienceproject\datascienceproject\src\datascienceproject\components\data_validation.py", line 29, in validate_all_columns
-    raise e
-  File "e:\Data analyst bootcamp\Projects\datascienceproject\datascienceproject\src\datascienceproject\components\data_validation.py", line 25, in validate_all_columns
-    with open(self.config.status_file,"w") as f:
-PermissionError: [Errno 13] Permission denied: 'artifacts/data_validation/status.txt'
-[2026-11-30 07:09:33,854: INFO: main: >>>> stage Data Ingestion stage started <<<<<<]
-[2026-11-30 07:09:33,856: INFO: common: yaml file: config\config.yaml loaded successfully]
-[2026-11-30 07:09:33,857: INFO: common: yaml file: params.yaml loaded successfully]
-[2026-11-30 07:09:33,859: INFO: common: yaml file: schema.yaml loaded successfully]
-[2026-11-30 07:09:33,859: INFO: common: created directory at:artifacts]
-[2026-11-30 07:09:33,859: INFO: common: created directory at:artifacts/data_ingestion]
-[2026-11-30 07:09:33,860: INFO: data_ingestion: file already exists]
-[2026-11-30 07:09:33,864: INFO: main: >>>> stage Data Ingestion stage complete <<<<<<]
-[2026-11-30 07:09:33,865: INFO: main: >>>> Stage Data Validation Stage started <<<<<<<<]
-[2026-11-30 07:09:33,867: INFO: common: yaml file: config\config.yaml loaded successfully]
-[2026-11-30 07:09:33,868: INFO: common: yaml file: params.yaml loaded successfully]
-[2026-11-30 07:09:33,869: INFO: common: yaml file: schema.yaml loaded successfully]
-[2026-11-30 07:09:33,871: INFO: common: created directory at:artifacts]
-[2026-11-30 07:09:33,871: INFO: common: created directory at:artifacts/data_ingestion]
-[2026-11-30 07:09:33,888: INFO: main: >>>>> stage Data Validation Stage completed <<<<<<]
+[2026-11-30 23:03:15,439: INFO: main: >>>> stage Data Ingestion stage started <<<<<<]
+[2026-11-30 23:03:15,442: INFO: common: yaml file: config\config.yaml loaded successfully]
+[2026-11-30 23:03:15,443: INFO: common: yaml file: params.yaml loaded successfully]
+[2026-11-30 23:03:15,445: INFO: common: yaml file: schema.yaml loaded successfully]
+[2026-11-30 23:03:15,445: INFO: common: created directory at:artifacts]
+[2026-11-30 23:03:15,445: INFO: common: created directory at:artifacts/data_ingestion]
+[2026-11-30 23:03:15,446: INFO: data_ingestion: file already exists]
+[2026-11-30 23:03:15,448: INFO: main: >>>> stage Data Ingestion stage complete <<<<<<]
+[2026-11-30 23:03:15,448: INFO: main: >>>> Stage Data Validation Stage started <<<<<<<<]
+[2026-11-30 23:03:15,450: INFO: common: yaml file: config\config.yaml loaded successfully]
+[2026-11-30 23:03:15,451: INFO: common: yaml file: params.yaml loaded successfully]
+[2026-11-30 23:03:15,453: INFO: common: yaml file: schema.yaml loaded successfully]
+[2026-11-30 23:03:15,453: INFO: common: created directory at:artifacts]
+[2026-11-30 23:03:15,454: INFO: common: created directory at:artifacts/data_ingestion]
+[2026-11-30 23:03:15,467: INFO: main: >>>>> stage Data Validation Stage completed <<<<<<]
+[2026-11-30 23:03:15,467: INFO: main: >>>> Stage Data Transformation Stage started <<<<<<<<]
+[2026-11-30 23:03:15,468: INFO: data_transformation_pipeline: True]
+[2026-11-30 23:03:15,469: INFO: common: yaml file: config\config.yaml loaded successfully]
+[2026-11-30 23:03:15,469: INFO: common: yaml file: params.yaml loaded successfully]
+[2026-11-30 23:03:15,471: INFO: common: yaml file: schema.yaml loaded successfully]
+[2026-11-30 23:03:15,472: INFO: common: created directory at:artifacts]
+[2026-11-30 23:03:15,472: INFO: common: created directory at:artifacts/data_tranformation]
+[2026-11-30 23:03:15,487: INFO: data_transformation: splitted data into train-test splits]
+[2026-11-30 23:03:15,487: INFO: data_transformation: (1199, 12)]
+[2026-11-30 23:03:15,488: INFO: data_transformation: (400, 12)]
+[2026-11-30 23:03:15,488: INFO: main: >>>>> stage Data Transformation Stage completed <<<<<<]

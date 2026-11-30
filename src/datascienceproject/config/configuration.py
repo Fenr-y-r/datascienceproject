@@ -1,6 +1,6 @@
 from src.datascienceproject.constants import *
 from src.datascienceproject.utils.common import read_yaml, create_directories
-from src.datascienceproject.entity.config_entity import DataIngestionconfig, DataValidationConfig
+from src.datascienceproject.entity.config_entity import DataIngestionconfig, DataValidationConfig, DatatransformationConfig
 class ConfigurationManager:
     def __init__(self,config_filepath=CONFIG_FILE_PATH,params_filepath=PARAM_FILE_PATH,schema_filepath=SCHEMA_FILE_PATH):
         self.config=read_yaml(config_filepath)
@@ -21,3 +21,10 @@ class ConfigurationManager:
         create_directories([config.root_dir])
         data_validation_config=DataValidationConfig(root_dir=config.root_dir,status_file=config.status_file,raw_data_dir=config.raw_data_dir,all_schema=schema)
         return data_validation_config    
+    
+    def get_data_transformation_config(self) -> DatatransformationConfig:
+        config=self.config.data_transformation
+        create_directories([config.root_dir])
+        data_transformation_config=DatatransformationConfig(config.root_dir,data_path=config.data_path)
+        return data_transformation_config
+        

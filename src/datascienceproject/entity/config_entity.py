@@ -14,3 +14,8 @@ class DataValidationConfig:
     status_file:str
     raw_data_dir:Path
     all_schema:dict
+    
+@dataclass
+class DatatransformationConfig:
+    root_dir: Path
+    data_path: Path
