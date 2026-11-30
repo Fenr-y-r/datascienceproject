@@ -1,5 +1,6 @@
 from src.datascienceproject import logger
 from src.datascienceproject.pipeline.data_ingestion_pipeline import DataIngestionPipeline
+from src.datascienceproject.pipeline.data_validation_pipeline import DataValidationPipeline
 
 
 STAGE_NAME="Data Ingestion stage"
@@ -11,3 +12,14 @@ try:
 except Exception as e:
     logger.exception(e)
     raise e
+
+Stage_name="Data Validation Stage"
+
+try:
+        logger.info(f">>>> Stage {Stage_name} started <<<<<<<<")
+        obj=DataValidationPipeline()
+        obj.initiate_data_validation()
+        logger.info(f">>>>> stage {Stage_name} completed <<<<<<")
+except Exception as e:
+        logger.exception(e)
+        raise e 

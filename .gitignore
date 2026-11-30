@@ -3,3 +3,4 @@ venv/
 /logs/logging.log
 /artifacts
 **/__pycache__
+.vscode/
