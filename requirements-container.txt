@@ -1,0 +1,11 @@
+mlflow-skinny
+flask
+pandas
+numpy
+scikit-learn
+python-box
+pyYaml
+tqdm
+ensure
+joblib
+flask-Cors

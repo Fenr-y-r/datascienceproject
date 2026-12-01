@@ -1,0 +1,11 @@
+venv/
+artifacts/
+.env
+.vscode/
+.git/
+.github/
+research/
+logs/
+mlruns/
+__pycache__/
+*.pyc
