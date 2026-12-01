@@ -26,7 +26,8 @@ File_list=[
     "requirements.txt",
     "setup.py",
     "research/reasearch.ipynb",
-    "templates/index.html"
+    "templates/index.html",
+    ".env"
 ]
 
 for filepath in File_list:

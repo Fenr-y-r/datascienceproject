@@ -1,6 +1,9 @@
 from src.datascienceproject.constants import *
 from src.datascienceproject.utils.common import read_yaml, create_directories
-from src.datascienceproject.entity.config_entity import DataIngestionconfig, DataValidationConfig, DatatransformationConfig, Modeltrainerconfig
+from src.datascienceproject.entity.config_entity import DataIngestionconfig, DataValidationConfig, DatatransformationConfig, Modeltrainerconfig, ModelEvaluationConfig
+import os
+from dotenv import load_dotenv
+load_dotenv()
 class ConfigurationManager:
     def __init__(self,config_filepath=CONFIG_FILE_PATH,params_filepath=PARAM_FILE_PATH,schema_filepath=SCHEMA_FILE_PATH):
         self.config=read_yaml(config_filepath)
@@ -33,13 +36,28 @@ class ConfigurationManager:
         schema=self.schema.TARGET_COLUMN
         params=self.params.ElasticNet
         create_directories([config.root_dir])
-        model_trainer_config=Modeltrainerconfig(root_dir=config.root_dir,
-                                                train_data=config.train_data,
-                                                test_data=config.test_data,
-                                                model_name=config.model_name,
-                                                alpha=params.alpha,
-                                                l1_ratio=params.l1_ratio,
-                                                target_column=schema.name
+        model_trainer_config=Modeltrainerconfig(
+            root_dir=config.root_dir,
+            train_data=config.train_data,
+            test_data=config.test_data,
+            model_name=config.model_name,
+            alpha=params.alpha,
+            l1_ratio=params.l1_ratio,
+            target_column=schema.name
                                                 )    
         return model_trainer_config
-        
+    def get_model_evaluation_config(self) -> ModelEvaluationConfig:
+        config=self.config.model_evaluation
+        schema=self.schema.TARGET_COLUMN
+        params=self.params.ElasticNet
+        create_directories([config.root_dir])
+        model_evaluation_config=ModelEvaluationConfig(
+            root_dir=config.root_dir,
+            test_data=config.test_data,
+            model_path=config.model_path,
+            metric_file=config.metric_file,
+            all_params=params,
+            mlflow_uri=os.getenv("MLFLOW_TRACKING_URI"),
+            target_column=schema.name
+                                                        )
+        return model_evaluation_config    
